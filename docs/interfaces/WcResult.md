@@ -6,7 +6,7 @@
 
 # Interface: WcResult
 
-Defined in: [src/wc.ts:10](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/wc.ts#L10)
+Defined in: [src/wc.ts:10](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L10)
 
 Statistics returned by [wc](../functions/wc.md).
 
@@ -16,7 +16,7 @@ Statistics returned by [wc](../functions/wc.md).
 
 > **letters**: `number`
 
-Defined in: [src/wc.ts:16](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/wc.ts#L16)
+Defined in: [src/wc.ts:16](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L16)
 
 Total number of characters (including whitespace).
 
@@ -26,7 +26,7 @@ Total number of characters (including whitespace).
 
 > **lines**: `number`
 
-Defined in: [src/wc.ts:12](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/wc.ts#L12)
+Defined in: [src/wc.ts:12](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L12)
 
 Number of lines (rows after splitting).
 
@@ -36,6 +36,6 @@ Number of lines (rows after splitting).
 
 > **words**: `number`
 
-Defined in: [src/wc.ts:14](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/wc.ts#L14)
+Defined in: [src/wc.ts:14](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L14)
 
 Number of words (sequences of alphanumeric characters).

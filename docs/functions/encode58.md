@@ -8,7 +8,7 @@
 
 > **encode58**(`input`, `charset?`): `string`
 
-Defined in: [src/base58.ts:72](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/base58.ts#L72)
+Defined in: [src/base58.ts:72](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L72)
 
 Encode a string to Base58.
 
@@ -22,7 +22,7 @@ The string to encode.
 
 ### charset?
 
-`"bitcoin"` \| `"flickr"` \| `"ripple"`
+`"bitcoin"` \| `"flickr"` \| `"ripple"` = `"bitcoin"`
 
 The charset variant to use (default: "bitcoin").
 

@@ -8,7 +8,7 @@
 
 > **decode32**(`input`, `charset?`): `string`
 
-Defined in: [src/base32.ts:136](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/base32.ts#L136)
+Defined in: [src/base32.ts:136](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L136)
 
 Decode a Base32 string.
 
@@ -22,7 +22,7 @@ The Base32 encoded string.
 
 ### charset?
 
-`"rfc4648"` \| `"hex"` \| `"crockford"`
+`"rfc4648"` \| `"hex"` \| `"crockford"` = `"rfc4648"`
 
 The charset variant to use (default: "rfc4648").
 

@@ -8,7 +8,7 @@
 
 > `const` **Base85Charset**: readonly \[`"ascii85"`, `"z85"`, `"rfc1924"`\]
 
-Defined in: [src/base85.ts:13](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/base85.ts#L13)
+Defined in: [src/base85.ts:13](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L13)
 
 Available Base85 charset variants.
 - `ascii85`: Adobe Ascii85 (btoa format)

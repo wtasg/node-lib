@@ -8,7 +8,7 @@
 
 > **fieldsFuncString**(`s`, `f`): `string`[]
 
-Defined in: [src/strings.ts:369](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/strings.ts#L369)
+Defined in: [src/strings.ts:369](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L369)
 
 FieldsFunc splits the string s at each run of code points c satisfying f(c)
 and returns an array of slices of s.

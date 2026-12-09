@@ -6,7 +6,7 @@
 
 # Interface: FileSystemDependencies
 
-Defined in: [src/find.ts:3](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/find.ts#L3)
+Defined in: [src/find.ts:3](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/find.ts:3](https://github.com/wtasg/node-lib/blob/1ee11d15e0962
 
 > **readdir**: (`_path`, `_opts`) => `Promise`\<`object`[]\>
 
-Defined in: [src/find.ts:4](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/find.ts#L4)
+Defined in: [src/find.ts:4](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L4)
 
 #### Parameters
 
@@ -36,9 +36,9 @@ Defined in: [src/find.ts:4](https://github.com/wtasg/node-lib/blob/1ee11d15e0962
 
 ### stat
 
-> **stat**: (`_path`) => `Promise`\<\{ `isDirectory`: `boolean`; \}\>
+> **stat**: (`_path`) => `Promise`\<\{ `isDirectory`(): `boolean`; \}\>
 
-Defined in: [src/find.ts:5](https://github.com/wtasg/node-lib/blob/1ee11d15e0962dff67357405c5de56cb28136fb5/src/find.ts#L5)
+Defined in: [src/find.ts:5](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L5)
 
 #### Parameters
 
@@ -48,4 +48,4 @@ Defined in: [src/find.ts:5](https://github.com/wtasg/node-lib/blob/1ee11d15e0962
 
 #### Returns
 
-`Promise`\<\{ `isDirectory`: `boolean`; \}\>
+`Promise`\<\{ `isDirectory`(): `boolean`; \}\>
