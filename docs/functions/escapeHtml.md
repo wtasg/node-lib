@@ -8,7 +8,7 @@
 
 > **escapeHtml**(`str`): `string`
 
-Defined in: [src/anchor.ts:13](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L13)
+Defined in: [src/anchor.ts:13](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L13)
 
 Escape special HTML characters in a string to prevent XSS.
 

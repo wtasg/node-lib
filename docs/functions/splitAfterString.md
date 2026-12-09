@@ -8,7 +8,7 @@
 
 > **splitAfterString**(`s`, `sep`): `string`[]
 
-Defined in: [src/strings.ts:828](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L828)
+Defined in: [src/strings.ts:830](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L830)
 
 SplitAfter slices s into all substrings after each instance of sep and
 returns a slice of those substrings.

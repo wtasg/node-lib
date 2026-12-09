@@ -8,7 +8,7 @@
 
 > **hashString**(`input`, `salt?`, `size?`): `number`
 
-Defined in: [src/hash.ts:48](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hash.ts#L48)
+Defined in: [src/hash.ts:48](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hash.ts#L48)
 
 Compute a simple non-cryptographic hash of a string value.
 

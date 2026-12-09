@@ -8,7 +8,7 @@
 
 > **indexByteString**(`s`, `c`): `number`
 
-Defined in: [src/strings.ts:511](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L511)
+Defined in: [src/strings.ts:513](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L513)
 
 IndexByte returns the index of the first instance of the byte b in s,
 or -1 if b is not present in s.

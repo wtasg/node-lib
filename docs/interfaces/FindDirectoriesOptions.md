@@ -6,7 +6,7 @@
 
 # Interface: FindDirectoriesOptions
 
-Defined in: [src/find.ts:8](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L8)
+Defined in: [src/find.ts:8](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L8)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/find.ts:8](https://github.com/wtasg/node-lib/blob/39ad7d8e4e341
 
 > `optional` **allowlist?**: `string`[] \| ((`_absPath`, `_name`) => `boolean`)
 
-Defined in: [src/find.ts:11](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L11)
+Defined in: [src/find.ts:11](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L11)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/find.ts:11](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34
 
 > `optional` **blocklist?**: `string`[] \| ((`_absPath`, `_name`) => `boolean`)
 
-Defined in: [src/find.ts:12](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L12)
+Defined in: [src/find.ts:12](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L12)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/find.ts:12](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34
 
 > `optional` **followSymlinks?**: `boolean`
 
-Defined in: [src/find.ts:10](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L10)
+Defined in: [src/find.ts:10](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L10)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [src/find.ts:10](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34
 
 > `optional` **maxDepth?**: `number`
 
-Defined in: [src/find.ts:9](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L9)
+Defined in: [src/find.ts:9](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L9)

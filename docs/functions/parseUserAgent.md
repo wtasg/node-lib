@@ -8,7 +8,7 @@
 
 > **parseUserAgent**(`ua`): [`UserAgentInfo`](../interfaces/UserAgentInfo.md)
 
-Defined in: [src/user-agent.ts:48](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L48)
+Defined in: [src/user-agent.ts:48](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L48)
 
 Parses a user-agent string into a UserAgentInfo object.
 

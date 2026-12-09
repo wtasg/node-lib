@@ -20,8 +20,10 @@ function decodeRuneFromBytes(bytes, pos) {
     if ((b0 & 0xC0) === 0x80) {
         return [0xFFFD, 1];
     }
-    let size = 0;
-    let codePoint = 0;
+    // Each branch below assigns before use or returns early, so no
+    // initializer is needed (eslint no-useless-assignment).
+    let size;
+    let codePoint;
     if (b0 < 0xE0) {
         // 2-byte sequence: 110xxxxx 10xxxxxx
         size = 2;

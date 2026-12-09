@@ -43,8 +43,10 @@ function decodeRuneFromBytes(bytes: Uint8Array, pos: number): [Rune, number] {
         return [0xFFFD, 1];
     }
 
-    let size = 0;
-    let codePoint = 0;
+    // Each branch below assigns before use or returns early, so no
+    // initializer is needed (eslint no-useless-assignment).
+    let size: number;
+    let codePoint: number;
 
     if (b0 < 0xE0) {
         // 2-byte sequence: 110xxxxx 10xxxxxx

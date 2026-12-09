@@ -8,7 +8,7 @@
 
 > **toUpperSpecialString**(`c`, `s`): `string`
 
-Defined in: [src/strings.ts:1005](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1005)
+Defined in: [src/strings.ts:1007](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1007)
 
 ToUpperSpecial returns a copy of the string s with all Unicode letters mapped
 to their upper case using the rules of the special case c (locale).

@@ -6,7 +6,7 @@
 
 # Interface: GitFsDependency
 
-Defined in: [src/git.ts:13](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/git.ts#L13)
+Defined in: [src/git.ts:13](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/git.ts#L13)
 
 Filesystem dependency for `isGitInit`, allowing test mocking.
 
@@ -16,7 +16,7 @@ Filesystem dependency for `isGitInit`, allowing test mocking.
 
 > **existsSync**: (`path`) => `boolean`
 
-Defined in: [src/git.ts:14](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/git.ts#L14)
+Defined in: [src/git.ts:14](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/git.ts#L14)
 
 #### Parameters
 

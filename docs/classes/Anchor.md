@@ -6,7 +6,7 @@
 
 # Class: Anchor
 
-Defined in: [src/anchor.ts:32](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L32)
+Defined in: [src/anchor.ts:32](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L32)
 
 A simple builder for an HTML `<a>` element.
 
@@ -25,7 +25,7 @@ link.toString(); // '<a href="https://example.com">Example</a>'
 
 > **new Anchor**(`href?`, `text?`): `Anchor`
 
-Defined in: [src/anchor.ts:36](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L36)
+Defined in: [src/anchor.ts:36](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L36)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/anchor.ts:36](https://github.com/wtasg/node-lib/blob/39ad7d8e4e
 
 > **href**: `string`
 
-Defined in: [src/anchor.ts:33](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L33)
+Defined in: [src/anchor.ts:33](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L33)
 
 ***
 
@@ -55,7 +55,7 @@ Defined in: [src/anchor.ts:33](https://github.com/wtasg/node-lib/blob/39ad7d8e4e
 
 > **text**: `string`
 
-Defined in: [src/anchor.ts:34](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L34)
+Defined in: [src/anchor.ts:34](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L34)
 
 ## Methods
 
@@ -63,7 +63,7 @@ Defined in: [src/anchor.ts:34](https://github.com/wtasg/node-lib/blob/39ad7d8e4e
 
 > **toString**(): `string`
 
-Defined in: [src/anchor.ts:41](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L41)
+Defined in: [src/anchor.ts:41](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L41)
 
 #### Returns
 

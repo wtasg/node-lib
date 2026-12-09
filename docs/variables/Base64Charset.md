@@ -8,7 +8,7 @@
 
 > `const` **Base64Charset**: readonly \[`"standard"`, `"urlsafe"`, `"imap"`, `"radix64"`\]
 
-Defined in: [src/base64.ts:13](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L13)
+Defined in: [src/base64.ts:13](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L13)
 
 Available Base64 charset variants.
 - `standard`: RFC 4648 standard alphabet (A-Z, a-z, 0-9, +, /)

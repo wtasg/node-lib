@@ -6,7 +6,7 @@
 
 # Class: ReplacerString
 
-Defined in: [src/strings.ts:1526](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1526)
+Defined in: [src/strings.ts:1528](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1528)
 
 Replacer replaces a list of strings with replacements.
 Instances are immutable after construction and can be safely reused
@@ -25,7 +25,7 @@ console.log(r.replace("<html>")); // "&lt;html&gt;"
 
 > **new ReplacerString**(...`oldnew`): `Replacer`
 
-Defined in: [src/strings.ts:1529](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1529)
+Defined in: [src/strings.ts:1531](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1531)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/strings.ts:1529](https://github.com/wtasg/node-lib/blob/39ad7d8
 
 > **replace**(`s`): `string`
 
-Defined in: [src/strings.ts:1545](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1545)
+Defined in: [src/strings.ts:1547](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1547)
 
 Replace returns a copy of s with all replacements performed.
 
@@ -67,7 +67,7 @@ String with replacements applied.
 
 > **writeString**(`w`, `s`): `number`
 
-Defined in: [src/strings.ts:1574](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1574)
+Defined in: [src/strings.ts:1576](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1576)
 
 WriteString writes to w the output of r.Replace(s).
 

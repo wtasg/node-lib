@@ -8,7 +8,7 @@
 
 > **format**(`fmt`, `obj`): `string`
 
-Defined in: [src/format.ts:27](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/format.ts#L27)
+Defined in: [src/format.ts:27](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/format.ts#L27)
 
 Replace `{key}` placeholders in `fmt` with values from `obj`.
 Keys that do not exist in `obj` are replaced with `undefined`.

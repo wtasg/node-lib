@@ -8,7 +8,7 @@
 
 > **findValue**(`obj`, `target`, `compare?`, `whenFound?`): `void`
 
-Defined in: [src/find-value.ts:66](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L66)
+Defined in: [src/find-value.ts:66](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L66)
 
 Search `obj` recursively for entries whose value satisfies `compare(target, value)`.
 Every match is reported via `whenFound`.

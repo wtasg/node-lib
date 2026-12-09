@@ -8,7 +8,7 @@
 
 > **hello**(`konsole?`): `Promise`\<`string`\>
 
-Defined in: [src/hello.ts:31](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hello.ts#L31)
+Defined in: [src/hello.ts:31](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hello.ts#L31)
 
 A sample function that should work to test if lib is installed correctly.
 

@@ -8,7 +8,7 @@
 
 > **trimPrefixString**(`s`, `prefix`): `string`
 
-Defined in: [src/strings.ts:1112](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1112)
+Defined in: [src/strings.ts:1114](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1114)
 
 TrimPrefix returns s without the provided leading prefix string.
 If s doesn't start with prefix, s is returned unchanged.

@@ -8,7 +8,7 @@
 
 > **fieldsFuncSeqString**(`s`, `f`): `Generator`\<`string`, `void`, `unknown`\>
 
-Defined in: [src/strings.ts:402](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L402)
+Defined in: [src/strings.ts:404](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L404)
 
 FieldsFuncSeq returns an iterator over substrings of s split around
 runs of code points satisfying f(c).

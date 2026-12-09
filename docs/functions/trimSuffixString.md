@@ -8,7 +8,7 @@
 
 > **trimSuffixString**(`s`, `suffix`): `string`
 
-Defined in: [src/strings.ts:1183](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1183)
+Defined in: [src/strings.ts:1185](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1185)
 
 TrimSuffix returns s without the provided trailing suffix string.
 If s doesn't end with suffix, s is returned unchanged.

@@ -8,7 +8,7 @@
 
 > **isAscii**(`charCode`): `boolean`
 
-Defined in: [src/braille.ts:18](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L18)
+Defined in: [src/braille.ts:18](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L18)
 
 Check whether a character code is within printable ASCII range (32–127).
 

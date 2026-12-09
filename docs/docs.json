@@ -75,7 +75,7 @@
 							"fileName": "src/anchor.ts",
 							"line": 36,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L36"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L36"
 						}
 					],
 					"signatures": [
@@ -90,7 +90,7 @@
 									"fileName": "src/anchor.ts",
 									"line": 36,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L36"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L36"
 								}
 							],
 							"parameters": [
@@ -139,7 +139,7 @@
 							"fileName": "src/anchor.ts",
 							"line": 33,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L33"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L33"
 						}
 					],
 					"type": {
@@ -158,7 +158,7 @@
 							"fileName": "src/anchor.ts",
 							"line": 34,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L34"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L34"
 						}
 					],
 					"type": {
@@ -177,7 +177,7 @@
 							"fileName": "src/anchor.ts",
 							"line": 41,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L41"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L41"
 						}
 					],
 					"signatures": [
@@ -192,7 +192,7 @@
 									"fileName": "src/anchor.ts",
 									"line": 41,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L41"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L41"
 								}
 							],
 							"type": {
@@ -229,7 +229,7 @@
 					"fileName": "src/anchor.ts",
 					"line": 32,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L32"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L32"
 				}
 			]
 		},
@@ -290,9 +290,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1212,
+							"line": 1214,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1212"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1214"
 						}
 					],
 					"signatures": [
@@ -324,9 +324,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1212,
+									"line": 1214,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1212"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1214"
 								}
 							],
 							"type": {
@@ -345,9 +345,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1223,
+							"line": 1225,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1223"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1225"
 						}
 					],
 					"signatures": [
@@ -368,9 +368,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1223,
+									"line": 1225,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1223"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1225"
 								}
 							],
 							"parameters": [
@@ -410,9 +410,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1232,
+							"line": 1234,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1232"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1234"
 						}
 					],
 					"signatures": [
@@ -444,9 +444,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1232,
+									"line": 1234,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1232"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1234"
 								}
 							],
 							"type": {
@@ -465,9 +465,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1239,
+							"line": 1241,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1239"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1241"
 						}
 					],
 					"signatures": [
@@ -488,9 +488,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1239,
+									"line": 1241,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1239"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1241"
 								}
 							],
 							"type": {
@@ -509,9 +509,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1249,
+							"line": 1251,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1249"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1251"
 						}
 					],
 					"signatures": [
@@ -543,9 +543,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1249,
+									"line": 1251,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1249"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1251"
 								}
 							],
 							"type": {
@@ -564,9 +564,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1260,
+							"line": 1262,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1260"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1262"
 						}
 					],
 					"signatures": [
@@ -598,9 +598,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1260,
+									"line": 1262,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1260"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1262"
 								}
 							],
 							"parameters": [
@@ -646,9 +646,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1273,
+							"line": 1275,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1273"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1275"
 						}
 					],
 					"signatures": [
@@ -669,9 +669,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1273,
+									"line": 1275,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1273"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1275"
 								}
 							],
 							"parameters": [
@@ -711,9 +711,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1286,
+							"line": 1288,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1286"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1288"
 						}
 					],
 					"signatures": [
@@ -745,9 +745,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1286,
+									"line": 1288,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1286"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1288"
 								}
 							],
 							"parameters": [
@@ -787,9 +787,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1300,
+							"line": 1302,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1300"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1302"
 						}
 					],
 					"signatures": [
@@ -821,9 +821,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1300,
+									"line": 1302,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1300"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1302"
 								}
 							],
 							"parameters": [
@@ -880,9 +880,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1201,
+					"line": 1203,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1201"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1203"
 				}
 			]
 		},
@@ -910,9 +910,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1313,
+							"line": 1315,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1313"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1315"
 						}
 					],
 					"signatures": [
@@ -925,9 +925,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1313,
+									"line": 1315,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1313"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1315"
 								}
 							],
 							"type": {
@@ -964,7 +964,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/typescript/lib/lib.es2022.error.d.ts",
-							"line": 26,
+							"line": 24,
 							"character": 4
 						}
 					],
@@ -990,7 +990,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/typescript/lib/lib.es5.d.ts",
-							"line": 1077,
+							"line": 1075,
 							"character": 4
 						}
 					],
@@ -1016,7 +1016,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/typescript/lib/lib.es5.d.ts",
-							"line": 1076,
+							"line": 1074,
 							"character": 4
 						}
 					],
@@ -1043,7 +1043,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/typescript/lib/lib.es5.d.ts",
-							"line": 1078,
+							"line": 1076,
 							"character": 4
 						}
 					],
@@ -1110,7 +1110,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/@types/node/globals.d.ts",
-							"line": 68,
+							"line": 67,
 							"character": 4
 						}
 					],
@@ -1137,7 +1137,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/@types/node/globals.d.ts",
-							"line": 52,
+							"line": 51,
 							"character": 4
 						}
 					],
@@ -1238,7 +1238,7 @@
 							"sources": [
 								{
 									"fileName": "node_modules/@types/node/globals.d.ts",
-									"line": 52,
+									"line": 51,
 									"character": 4
 								}
 							],
@@ -1307,7 +1307,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/typescript/lib/lib.esnext.error.d.ts",
-							"line": 23,
+							"line": 21,
 							"character": 4
 						}
 					],
@@ -1332,7 +1332,7 @@
 							"sources": [
 								{
 									"fileName": "node_modules/typescript/lib/lib.esnext.error.d.ts",
-									"line": 23,
+									"line": 21,
 									"character": 4
 								}
 							],
@@ -1392,7 +1392,7 @@
 					"sources": [
 						{
 							"fileName": "node_modules/@types/node/globals.d.ts",
-							"line": 56,
+							"line": 55,
 							"character": 4
 						}
 					],
@@ -1423,7 +1423,7 @@
 							"sources": [
 								{
 									"fileName": "node_modules/@types/node/globals.d.ts",
-									"line": 56,
+									"line": 55,
 									"character": 4
 								}
 							],
@@ -1518,9 +1518,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1312,
+					"line": 1314,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1312"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1314"
 				}
 			],
 			"extendedTypes": [
@@ -1571,9 +1571,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1334,
+							"line": 1336,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1334"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1336"
 						}
 					],
 					"signatures": [
@@ -1586,9 +1586,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1334,
+									"line": 1336,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1334"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1336"
 								}
 							],
 							"parameters": [
@@ -1622,9 +1622,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1343,
+							"line": 1345,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1343"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1345"
 						}
 					],
 					"signatures": [
@@ -1656,9 +1656,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1343,
+									"line": 1345,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1343"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1345"
 								}
 							],
 							"type": {
@@ -1677,9 +1677,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1364,
+							"line": 1366,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1364"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1366"
 						}
 					],
 					"signatures": [
@@ -1720,9 +1720,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1364,
+									"line": 1366,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1364"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1366"
 								}
 							],
 							"parameters": [
@@ -1768,9 +1768,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1385,
+							"line": 1387,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1385"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1387"
 						}
 					],
 					"signatures": [
@@ -1820,9 +1820,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1385,
+									"line": 1387,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1385"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1387"
 								}
 							],
 							"parameters": [
@@ -1887,9 +1887,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1401,
+							"line": 1403,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1401"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1403"
 						}
 					],
 					"signatures": [
@@ -1930,9 +1930,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1401,
+									"line": 1403,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1401"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1403"
 								}
 							],
 							"type": {
@@ -1951,9 +1951,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1416,
+							"line": 1418,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1416"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1418"
 						}
 					],
 					"signatures": [
@@ -1994,9 +1994,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1416,
+									"line": 1418,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1416"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1418"
 								}
 							],
 							"type": {
@@ -2024,9 +2024,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1432,
+							"line": 1434,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1432"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1434"
 						}
 					],
 					"signatures": [
@@ -2047,9 +2047,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1432,
+									"line": 1434,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1432"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1434"
 								}
 							],
 							"parameters": [
@@ -2089,9 +2089,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1448,
+							"line": 1450,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1448"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1450"
 						}
 					],
 					"signatures": [
@@ -2141,9 +2141,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1448,
+									"line": 1450,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1448"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1450"
 								}
 							],
 							"parameters": [
@@ -2202,9 +2202,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1353,
+							"line": 1355,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1353"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1355"
 						}
 					],
 					"signatures": [
@@ -2236,9 +2236,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1353,
+									"line": 1355,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1353"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1355"
 								}
 							],
 							"type": {
@@ -2257,9 +2257,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1468,
+							"line": 1470,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1468"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1470"
 						}
 					],
 					"signatures": [
@@ -2291,9 +2291,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1468,
+									"line": 1470,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1468"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1470"
 								}
 							],
 							"type": {
@@ -2312,9 +2312,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1482,
+							"line": 1484,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1482"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1484"
 						}
 					],
 					"signatures": [
@@ -2346,9 +2346,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1482,
+									"line": 1484,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1482"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1484"
 								}
 							],
 							"type": {
@@ -2367,9 +2367,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1496,
+							"line": 1498,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1496"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1498"
 						}
 					],
 					"signatures": [
@@ -2401,9 +2401,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1496,
+									"line": 1498,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1496"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1498"
 								}
 							],
 							"parameters": [
@@ -2464,9 +2464,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1329,
+					"line": 1331,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1329"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1331"
 				}
 			]
 		},
@@ -2505,9 +2505,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1529,
+							"line": 1531,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1529"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1531"
 						}
 					],
 					"signatures": [
@@ -2520,9 +2520,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1529,
+									"line": 1531,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1529"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1531"
 								}
 							],
 							"parameters": [
@@ -2561,9 +2561,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1545,
+							"line": 1547,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1545"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1547"
 						}
 					],
 					"signatures": [
@@ -2595,9 +2595,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1545,
+									"line": 1547,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1545"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1547"
 								}
 							],
 							"parameters": [
@@ -2637,9 +2637,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1574,
+							"line": 1576,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1574"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1576"
 						}
 					],
 					"signatures": [
@@ -2671,9 +2671,9 @@
 							"sources": [
 								{
 									"fileName": "src/strings.ts",
-									"line": 1574,
+									"line": 1576,
 									"character": 4,
-									"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1574"
+									"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1576"
 								}
 							],
 							"parameters": [
@@ -2744,9 +2744,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1526,
+					"line": 1528,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1526"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1528"
 				}
 			]
 		},
@@ -2784,7 +2784,7 @@
 							"fileName": "src/braille.ts",
 							"line": 153,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L153"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L153"
 						}
 					],
 					"type": {
@@ -2811,7 +2811,7 @@
 							"fileName": "src/braille.ts",
 							"line": 155,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L155"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L155"
 						}
 					],
 					"type": {
@@ -2834,7 +2834,7 @@
 					"fileName": "src/braille.ts",
 					"line": 151,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L151"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L151"
 				}
 			]
 		},
@@ -2872,7 +2872,7 @@
 							"fileName": "src/braille.ts",
 							"line": 143,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L143"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L143"
 						}
 					],
 					"type": {
@@ -2899,7 +2899,7 @@
 							"fileName": "src/braille.ts",
 							"line": 145,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L145"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L145"
 						}
 					],
 					"type": {
@@ -2926,7 +2926,7 @@
 							"fileName": "src/braille.ts",
 							"line": 141,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L141"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L141"
 						}
 					],
 					"type": {
@@ -2950,7 +2950,7 @@
 					"fileName": "src/braille.ts",
 					"line": 139,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L139"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L139"
 				}
 			]
 		},
@@ -2972,7 +2972,7 @@
 							"fileName": "src/find.ts",
 							"line": 4,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L4"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L4"
 						}
 					],
 					"type": {
@@ -3028,7 +3028,7 @@
 																	"fileName": "src/find.ts",
 																	"line": 4,
 																	"character": 38,
-																	"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L4"
+																	"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L4"
 																}
 															],
 															"type": {
@@ -3079,7 +3079,7 @@
 																		"fileName": "src/find.ts",
 																		"line": 4,
 																		"character": 74,
-																		"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L4"
+																		"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L4"
 																	}
 																],
 																"type": {
@@ -3098,7 +3098,7 @@
 																		"fileName": "src/find.ts",
 																		"line": 4,
 																		"character": 88,
-																		"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L4"
+																		"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L4"
 																	}
 																],
 																"signatures": [
@@ -3113,7 +3113,7 @@
 																				"fileName": "src/find.ts",
 																				"line": 4,
 																				"character": 88,
-																				"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L4"
+																				"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L4"
 																			}
 																		],
 																		"type": {
@@ -3161,7 +3161,7 @@
 							"fileName": "src/find.ts",
 							"line": 5,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L5"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L5"
 						}
 					],
 					"type": {
@@ -3220,7 +3220,7 @@
 																	"fileName": "src/find.ts",
 																	"line": 5,
 																	"character": 39,
-																	"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L5"
+																	"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L5"
 																}
 															],
 															"signatures": [
@@ -3235,7 +3235,7 @@
 																			"fileName": "src/find.ts",
 																			"line": 5,
 																			"character": 39,
-																			"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L5"
+																			"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L5"
 																		}
 																	],
 																	"type": {
@@ -3280,7 +3280,7 @@
 					"fileName": "src/find.ts",
 					"line": 3,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L3"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L3"
 				}
 			]
 		},
@@ -3304,7 +3304,7 @@
 							"fileName": "src/find.ts",
 							"line": 11,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L11"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L11"
 						}
 					],
 					"type": {
@@ -3380,7 +3380,7 @@
 							"fileName": "src/find.ts",
 							"line": 12,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L12"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L12"
 						}
 					],
 					"type": {
@@ -3456,7 +3456,7 @@
 							"fileName": "src/find.ts",
 							"line": 10,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L10"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L10"
 						}
 					],
 					"type": {
@@ -3477,7 +3477,7 @@
 							"fileName": "src/find.ts",
 							"line": 9,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L9"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L9"
 						}
 					],
 					"type": {
@@ -3502,7 +3502,7 @@
 					"fileName": "src/find.ts",
 					"line": 8,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L8"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L8"
 				}
 			]
 		},
@@ -3540,7 +3540,7 @@
 							"fileName": "src/find-value.ts",
 							"line": 12,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L12"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L12"
 						}
 					],
 					"type": {
@@ -3567,7 +3567,7 @@
 							"fileName": "src/find-value.ts",
 							"line": 14,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L14"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L14"
 						}
 					],
 					"type": {
@@ -3590,7 +3590,7 @@
 					"fileName": "src/find-value.ts",
 					"line": 10,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L10"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L10"
 				}
 			]
 		},
@@ -3628,7 +3628,7 @@
 							"fileName": "src/git.ts",
 							"line": 14,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/git.ts#L14"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/git.ts#L14"
 						}
 					],
 					"type": {
@@ -3682,7 +3682,7 @@
 					"fileName": "src/git.ts",
 					"line": 13,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/git.ts#L13"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/git.ts#L13"
 				}
 			]
 		},
@@ -3720,7 +3720,7 @@
 							"fileName": "src/user-agent.ts",
 							"line": 8,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L8"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L8"
 						}
 					],
 					"type": {
@@ -3747,7 +3747,7 @@
 							"fileName": "src/user-agent.ts",
 							"line": 20,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L20"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L20"
 						}
 					],
 					"type": {
@@ -3774,7 +3774,7 @@
 							"fileName": "src/user-agent.ts",
 							"line": 24,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L24"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L24"
 						}
 					],
 					"type": {
@@ -3801,7 +3801,7 @@
 							"fileName": "src/user-agent.ts",
 							"line": 16,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L16"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L16"
 						}
 					],
 					"type": {
@@ -3828,7 +3828,7 @@
 							"fileName": "src/user-agent.ts",
 							"line": 12,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L12"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L12"
 						}
 					],
 					"type": {
@@ -3854,7 +3854,7 @@
 					"fileName": "src/user-agent.ts",
 					"line": 4,
 					"character": 17,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L4"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L4"
 				}
 			]
 		},
@@ -3902,7 +3902,7 @@
 							"fileName": "src/wc.ts",
 							"line": 16,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L16"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/wc.ts#L16"
 						}
 					],
 					"type": {
@@ -3929,7 +3929,7 @@
 							"fileName": "src/wc.ts",
 							"line": 12,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L12"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/wc.ts#L12"
 						}
 					],
 					"type": {
@@ -3956,7 +3956,7 @@
 							"fileName": "src/wc.ts",
 							"line": 14,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L14"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/wc.ts#L14"
 						}
 					],
 					"type": {
@@ -3980,7 +3980,7 @@
 					"fileName": "src/wc.ts",
 					"line": 10,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L10"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/wc.ts#L10"
 				}
 			]
 		},
@@ -4010,7 +4010,7 @@
 							"fileName": "src/strings.ts",
 							"line": 16,
 							"character": 4,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L16"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L16"
 						}
 					],
 					"type": {
@@ -4070,7 +4070,7 @@
 					"fileName": "src/strings.ts",
 					"line": 15,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L15"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L15"
 				}
 			]
 		},
@@ -4093,7 +4093,7 @@
 					"fileName": "src/base32.ts",
 					"line": 18,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L18"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base32.ts#L18"
 				}
 			],
 			"type": {
@@ -4132,7 +4132,7 @@
 					"fileName": "src/base58.ts",
 					"line": 18,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L18"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base58.ts#L18"
 				}
 			],
 			"type": {
@@ -4171,7 +4171,7 @@
 					"fileName": "src/base64.ts",
 					"line": 18,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L18"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L18"
 				}
 			],
 			"type": {
@@ -4210,7 +4210,7 @@
 					"fileName": "src/base85.ts",
 					"line": 18,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L18"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base85.ts#L18"
 				}
 			],
 			"type": {
@@ -4249,7 +4249,7 @@
 					"fileName": "src/find-value.ts",
 					"line": 25,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L25"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L25"
 				}
 			],
 			"type": {
@@ -4310,7 +4310,7 @@
 					"fileName": "src/find-value.ts",
 					"line": 20,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L20"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L20"
 				}
 			],
 			"type": {
@@ -4380,7 +4380,7 @@
 					"fileName": "src/strings.ts",
 					"line": 4,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L4"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L4"
 				}
 			],
 			"type": {
@@ -4407,7 +4407,7 @@
 					"fileName": "src/strings.ts",
 					"line": 10,
 					"character": 5,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L10"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L10"
 				}
 			],
 			"type": {
@@ -4436,7 +4436,7 @@
 					"fileName": "src/braille.ts",
 					"line": 218,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L218"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L218"
 				}
 			],
 			"type": {
@@ -4475,7 +4475,7 @@
 					"fileName": "src/braille.ts",
 					"line": 161,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L161"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L161"
 				}
 			],
 			"type": {
@@ -4505,7 +4505,7 @@
 					"fileName": "src/braille.ts",
 					"line": 187,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L187"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L187"
 				}
 			],
 			"type": {
@@ -4568,7 +4568,7 @@
 					"fileName": "src/base32.ts",
 					"line": 13,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L13"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base32.ts#L13"
 				}
 			],
 			"type": {
@@ -4639,7 +4639,7 @@
 					"fileName": "src/base58.ts",
 					"line": 13,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L13"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base58.ts#L13"
 				}
 			],
 			"type": {
@@ -4718,7 +4718,7 @@
 					"fileName": "src/base64.ts",
 					"line": 13,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L13"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L13"
 				}
 			],
 			"type": {
@@ -4793,7 +4793,7 @@
 					"fileName": "src/base85.ts",
 					"line": 13,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L13"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base85.ts#L13"
 				}
 			],
 			"type": {
@@ -4850,7 +4850,7 @@
 					"fileName": "src/braille.ts",
 					"line": 166,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L166"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L166"
 				}
 			],
 			"type": {
@@ -4880,7 +4880,7 @@
 					"fileName": "src/braille.ts",
 					"line": 204,
 					"character": 6,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L204"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L204"
 				}
 			],
 			"type": {
@@ -4909,7 +4909,7 @@
 					"fileName": "src/braille.ts",
 					"line": 102,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L102"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L102"
 				}
 			],
 			"signatures": [
@@ -4952,7 +4952,7 @@
 							"fileName": "src/braille.ts",
 							"line": 102,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L102"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L102"
 						}
 					],
 					"parameters": [
@@ -5015,7 +5015,7 @@
 					"fileName": "src/braille.ts",
 					"line": 84,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L84"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L84"
 				}
 			],
 			"signatures": [
@@ -5058,7 +5058,7 @@
 							"fileName": "src/braille.ts",
 							"line": 84,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L84"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L84"
 						}
 					],
 					"parameters": [
@@ -5100,7 +5100,7 @@
 					"fileName": "src/braille.ts",
 					"line": 129,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L129"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L129"
 				}
 			],
 			"signatures": [
@@ -5150,7 +5150,7 @@
 							"fileName": "src/braille.ts",
 							"line": 129,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L129"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L129"
 						}
 					],
 					"parameters": [
@@ -5201,7 +5201,7 @@
 					"fileName": "src/braille.ts",
 					"line": 65,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L65"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L65"
 				}
 			],
 			"signatures": [
@@ -5244,7 +5244,7 @@
 							"fileName": "src/braille.ts",
 							"line": 65,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L65"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L65"
 						}
 					],
 					"parameters": [
@@ -5307,7 +5307,7 @@
 					"fileName": "src/braille.ts",
 					"line": 47,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L47"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L47"
 				}
 			],
 			"signatures": [
@@ -5350,7 +5350,7 @@
 							"fileName": "src/braille.ts",
 							"line": 47,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L47"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L47"
 						}
 					],
 					"parameters": [
@@ -5392,7 +5392,7 @@
 					"fileName": "src/braille.ts",
 					"line": 116,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L116"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L116"
 				}
 			],
 			"signatures": [
@@ -5442,7 +5442,7 @@
 							"fileName": "src/braille.ts",
 							"line": 116,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L116"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L116"
 						}
 					],
 					"parameters": [
@@ -5491,9 +5491,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 132,
+					"line": 134,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L132"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L134"
 				}
 			],
 			"signatures": [
@@ -5534,9 +5534,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 132,
+							"line": 134,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L132"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L134"
 						}
 					],
 					"parameters": [
@@ -5576,9 +5576,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 148,
+					"line": 150,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L148"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L150"
 				}
 			],
 			"signatures": [
@@ -5619,9 +5619,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 148,
+							"line": 150,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L148"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L150"
 						}
 					],
 					"parameters": [
@@ -5680,9 +5680,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 181,
+					"line": 183,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L181"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L183"
 				}
 			],
 			"signatures": [
@@ -5723,9 +5723,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 181,
+							"line": 183,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L181"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L183"
 						}
 					],
 					"parameters": [
@@ -5784,9 +5784,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 199,
+					"line": 201,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L199"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L201"
 				}
 			],
 			"signatures": [
@@ -5827,9 +5827,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 199,
+							"line": 201,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L199"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L201"
 						}
 					],
 					"parameters": [
@@ -5920,9 +5920,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 218,
+					"line": 220,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L218"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L220"
 				}
 			],
 			"signatures": [
@@ -5963,9 +5963,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 218,
+							"line": 220,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L218"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L220"
 						}
 					],
 					"parameters": [
@@ -6024,9 +6024,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 166,
+					"line": 168,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L166"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L168"
 				}
 			],
 			"signatures": [
@@ -6067,9 +6067,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 166,
+							"line": 168,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L166"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L168"
 						}
 					],
 					"parameters": [
@@ -6130,7 +6130,7 @@
 					"fileName": "src/bits.ts",
 					"line": 81,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L81"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L81"
 				}
 			],
 			"signatures": [
@@ -6181,7 +6181,7 @@
 							"fileName": "src/bits.ts",
 							"line": 81,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L81"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L81"
 						}
 					],
 					"parameters": [
@@ -6230,9 +6230,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 236,
+					"line": 238,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L236"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L238"
 				}
 			],
 			"signatures": [
@@ -6273,9 +6273,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 236,
+							"line": 238,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L236"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L238"
 						}
 					],
 					"parameters": [
@@ -6336,7 +6336,7 @@
 					"fileName": "src/bits.ts",
 					"line": 118,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L118"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L118"
 				}
 			],
 			"signatures": [
@@ -6387,7 +6387,7 @@
 							"fileName": "src/bits.ts",
 							"line": 118,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L118"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L118"
 						}
 					],
 					"parameters": [
@@ -6438,7 +6438,7 @@
 					"fileName": "src/bits.ts",
 					"line": 94,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L94"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L94"
 				}
 			],
 			"signatures": [
@@ -6505,7 +6505,7 @@
 							"fileName": "src/bits.ts",
 							"line": 94,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L94"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L94"
 						}
 					],
 					"parameters": [
@@ -6575,7 +6575,7 @@
 					"fileName": "src/find.ts",
 					"line": 19,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L19"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L19"
 				}
 			],
 			"signatures": [
@@ -6598,7 +6598,7 @@
 							"fileName": "src/find.ts",
 							"line": 19,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find.ts#L19"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find.ts#L19"
 						}
 					],
 					"parameters": [
@@ -6693,9 +6693,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 284,
+					"line": 286,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L284"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L286"
 				}
 			],
 			"signatures": [
@@ -6731,9 +6731,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 284,
+							"line": 286,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L284"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L286"
 						}
 					],
 					"parameters": [
@@ -6794,9 +6794,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 284,
+											"line": 286,
 											"character": 49,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L284"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L286"
 										}
 									],
 									"type": {
@@ -6813,9 +6813,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 284,
+											"line": 286,
 											"character": 64,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L284"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L286"
 										}
 									],
 									"type": {
@@ -6847,9 +6847,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 264,
+					"line": 266,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L264"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L266"
 				}
 			],
 			"signatures": [
@@ -6885,9 +6885,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 264,
+							"line": 266,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L264"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L266"
 						}
 					],
 					"parameters": [
@@ -6948,9 +6948,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 264,
+											"line": 266,
 											"character": 56,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L264"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L266"
 										}
 									],
 									"type": {
@@ -6967,9 +6967,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 264,
+											"line": 266,
 											"character": 40,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L264"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L266"
 										}
 									],
 									"type": {
@@ -6986,9 +6986,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 264,
+											"line": 266,
 											"character": 71,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L264"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L266"
 										}
 									],
 									"type": {
@@ -7021,9 +7021,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 303,
+					"line": 305,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L303"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L305"
 				}
 			],
 			"signatures": [
@@ -7059,9 +7059,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 303,
+							"line": 305,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L303"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L305"
 						}
 					],
 					"parameters": [
@@ -7122,9 +7122,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 303,
+											"line": 305,
 											"character": 49,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L303"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L305"
 										}
 									],
 									"type": {
@@ -7141,9 +7141,9 @@
 									"sources": [
 										{
 											"fileName": "src/strings.ts",
-											"line": 303,
+											"line": 305,
 											"character": 65,
-											"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L303"
+											"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L305"
 										}
 									],
 									"type": {
@@ -7177,7 +7177,7 @@
 					"fileName": "src/base64.ts",
 					"line": 119,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L119"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L119"
 				}
 			],
 			"signatures": [
@@ -7229,7 +7229,7 @@
 							"fileName": "src/base64.ts",
 							"line": 119,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L119"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L119"
 						}
 					],
 					"parameters": [
@@ -7308,7 +7308,7 @@
 					"fileName": "src/base32.ts",
 					"line": 136,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L136"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base32.ts#L136"
 				}
 			],
 			"signatures": [
@@ -7360,7 +7360,7 @@
 							"fileName": "src/base32.ts",
 							"line": 136,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L136"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base32.ts#L136"
 						}
 					],
 					"parameters": [
@@ -7435,7 +7435,7 @@
 					"fileName": "src/base58.ts",
 					"line": 132,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L132"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base58.ts#L132"
 				}
 			],
 			"signatures": [
@@ -7487,7 +7487,7 @@
 							"fileName": "src/base58.ts",
 							"line": 132,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L132"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base58.ts#L132"
 						}
 					],
 					"parameters": [
@@ -7562,7 +7562,7 @@
 					"fileName": "src/base85.ts",
 					"line": 135,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L135"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base85.ts#L135"
 				}
 			],
 			"signatures": [
@@ -7614,7 +7614,7 @@
 							"fileName": "src/base85.ts",
 							"line": 135,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L135"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base85.ts#L135"
 						}
 					],
 					"parameters": [
@@ -7689,7 +7689,7 @@
 					"fileName": "src/base64.ts",
 					"line": 79,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L79"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L79"
 				}
 			],
 			"signatures": [
@@ -7732,7 +7732,7 @@
 							"fileName": "src/base64.ts",
 							"line": 79,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base64.ts#L79"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base64.ts#L79"
 						}
 					],
 					"parameters": [
@@ -7811,7 +7811,7 @@
 					"fileName": "src/base32.ts",
 					"line": 81,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L81"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base32.ts#L81"
 				}
 			],
 			"signatures": [
@@ -7854,7 +7854,7 @@
 							"fileName": "src/base32.ts",
 							"line": 81,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base32.ts#L81"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base32.ts#L81"
 						}
 					],
 					"parameters": [
@@ -7929,7 +7929,7 @@
 					"fileName": "src/base58.ts",
 					"line": 72,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L72"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base58.ts#L72"
 				}
 			],
 			"signatures": [
@@ -7972,7 +7972,7 @@
 							"fileName": "src/base58.ts",
 							"line": 72,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base58.ts#L72"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base58.ts#L72"
 						}
 					],
 					"parameters": [
@@ -8047,7 +8047,7 @@
 					"fileName": "src/base85.ts",
 					"line": 73,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L73"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base85.ts#L73"
 				}
 			],
 			"signatures": [
@@ -8090,7 +8090,7 @@
 							"fileName": "src/base85.ts",
 							"line": 73,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/base85.ts#L73"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/base85.ts#L73"
 						}
 					],
 					"parameters": [
@@ -8163,9 +8163,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 344,
+					"line": 346,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L344"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L346"
 				}
 			],
 			"signatures": [
@@ -8178,9 +8178,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 344,
+							"line": 346,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L344"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L346"
 						}
 					],
 					"parameters": [
@@ -8225,7 +8225,7 @@
 					"fileName": "src/anchor.ts",
 					"line": 13,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L13"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L13"
 				}
 			],
 			"signatures": [
@@ -8259,7 +8259,7 @@
 							"fileName": "src/anchor.ts",
 							"line": 13,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/anchor.ts#L13"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/anchor.ts#L13"
 						}
 					],
 					"parameters": [
@@ -8299,9 +8299,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 402,
+					"line": 404,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L402"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L404"
 				}
 			],
 			"signatures": [
@@ -8333,9 +8333,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 402,
+							"line": 404,
 							"character": 10,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L402"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L404"
 						}
 					],
 					"parameters": [
@@ -8446,9 +8446,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 369,
+					"line": 371,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L369"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L371"
 				}
 			],
 			"signatures": [
@@ -8480,9 +8480,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 369,
+							"line": 371,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L369"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L371"
 						}
 					],
 					"parameters": [
@@ -8576,9 +8576,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 432,
+					"line": 434,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L432"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L434"
 				}
 			],
 			"signatures": [
@@ -8610,9 +8610,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 432,
+							"line": 434,
 							"character": 10,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L432"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L434"
 						}
 					],
 					"parameters": [
@@ -8672,9 +8672,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 356,
+					"line": 358,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L356"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L358"
 				}
 			],
 			"signatures": [
@@ -8706,9 +8706,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 356,
+							"line": 358,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L356"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L358"
 						}
 					],
 					"parameters": [
@@ -8753,7 +8753,7 @@
 					"fileName": "src/find-value.ts",
 					"line": 66,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L66"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L66"
 				}
 			],
 			"signatures": [
@@ -8811,7 +8811,7 @@
 							"fileName": "src/find-value.ts",
 							"line": 66,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L66"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L66"
 						}
 					],
 					"parameters": [
@@ -8942,7 +8942,7 @@
 					"fileName": "src/find-value.ts",
 					"line": 96,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L96"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L96"
 				}
 			],
 			"signatures": [
@@ -8984,7 +8984,7 @@
 							"fileName": "src/find-value.ts",
 							"line": 96,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/find-value.ts#L96"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/find-value.ts#L96"
 						}
 					],
 					"parameters": [
@@ -9115,7 +9115,7 @@
 					"fileName": "src/format.ts",
 					"line": 27,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/format.ts#L27"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/format.ts#L27"
 				}
 			],
 			"signatures": [
@@ -9207,7 +9207,7 @@
 							"fileName": "src/format.ts",
 							"line": 27,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/format.ts#L27"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/format.ts#L27"
 						}
 					],
 					"parameters": [
@@ -9292,7 +9292,7 @@
 					"fileName": "src/hash.ts",
 					"line": 23,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hash.ts#L23"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hash.ts#L23"
 				}
 			],
 			"signatures": [
@@ -9335,7 +9335,7 @@
 							"fileName": "src/hash.ts",
 							"line": 23,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hash.ts#L23"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hash.ts#L23"
 						}
 					],
 					"parameters": [
@@ -9377,7 +9377,7 @@
 					"fileName": "src/hash.ts",
 					"line": 48,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hash.ts#L48"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hash.ts#L48"
 				}
 			],
 			"signatures": [
@@ -9436,7 +9436,7 @@
 							"fileName": "src/hash.ts",
 							"line": 48,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hash.ts#L48"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hash.ts#L48"
 						}
 					],
 					"parameters": [
@@ -9518,9 +9518,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 448,
+					"line": 450,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L448"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L450"
 				}
 			],
 			"signatures": [
@@ -9561,9 +9561,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 448,
+							"line": 450,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L448"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L450"
 						}
 					],
 					"parameters": [
@@ -9622,9 +9622,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 464,
+					"line": 466,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L464"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L466"
 				}
 			],
 			"signatures": [
@@ -9665,9 +9665,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 464,
+							"line": 466,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L464"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L466"
 						}
 					],
 					"parameters": [
@@ -9728,7 +9728,7 @@
 					"fileName": "src/hello.ts",
 					"line": 31,
 					"character": 15,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hello.ts#L31"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hello.ts#L31"
 				}
 			],
 			"signatures": [
@@ -9780,7 +9780,7 @@
 							"fileName": "src/hello.ts",
 							"line": 31,
 							"character": 15,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/hello.ts#L31"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/hello.ts#L31"
 						}
 					],
 					"parameters": [
@@ -9804,7 +9804,7 @@
 								"type": "reference",
 								"target": {
 									"packageName": "@types/node",
-									"packagePath": "console.d.ts",
+									"packagePath": "web-globals/console.d.ts",
 									"qualifiedName": "__global.Console"
 								},
 								"name": "Console",
@@ -9841,9 +9841,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 493,
+					"line": 495,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L493"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L495"
 				}
 			],
 			"signatures": [
@@ -9875,9 +9875,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 493,
+							"line": 495,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L493"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L495"
 						}
 					],
 					"parameters": [
@@ -9936,9 +9936,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 511,
+					"line": 513,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L511"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L513"
 				}
 			],
 			"signatures": [
@@ -9970,9 +9970,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 511,
+							"line": 513,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L511"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L513"
 						}
 					],
 					"parameters": [
@@ -10031,9 +10031,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 526,
+					"line": 528,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L526"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L528"
 				}
 			],
 			"signatures": [
@@ -10065,9 +10065,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 526,
+							"line": 528,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L526"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L528"
 						}
 					],
 					"parameters": [
@@ -10158,9 +10158,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 543,
+					"line": 545,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L543"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L545"
 				}
 			],
 			"signatures": [
@@ -10192,9 +10192,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 543,
+							"line": 545,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L543"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L545"
 						}
 					],
 					"parameters": [
@@ -10253,9 +10253,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 481,
+					"line": 483,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L481"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L483"
 				}
 			],
 			"signatures": [
@@ -10296,9 +10296,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 481,
+							"line": 483,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L481"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L483"
 						}
 					],
 					"parameters": [
@@ -10359,7 +10359,7 @@
 					"fileName": "src/braille.ts",
 					"line": 18,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L18"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L18"
 				}
 			],
 			"signatures": [
@@ -10397,7 +10397,7 @@
 							"fileName": "src/braille.ts",
 							"line": 18,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L18"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L18"
 						}
 					],
 					"parameters": [
@@ -10439,7 +10439,7 @@
 					"fileName": "src/braille.ts",
 					"line": 29,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L29"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L29"
 				}
 			],
 			"signatures": [
@@ -10485,7 +10485,7 @@
 							"fileName": "src/braille.ts",
 							"line": 29,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/braille.ts#L29"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/braille.ts#L29"
 						}
 					],
 					"parameters": [
@@ -10527,7 +10527,7 @@
 					"fileName": "src/git.ts",
 					"line": 32,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/git.ts#L32"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/git.ts#L32"
 				}
 			],
 			"signatures": [
@@ -10590,7 +10590,7 @@
 							"fileName": "src/git.ts",
 							"line": 32,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/git.ts#L32"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/git.ts#L32"
 						}
 					],
 					"parameters": [
@@ -10673,7 +10673,7 @@
 					"fileName": "src/primitive.ts",
 					"line": 22,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/primitive.ts#L22"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/primitive.ts#L22"
 				}
 			],
 			"signatures": [
@@ -10784,7 +10784,7 @@
 							"fileName": "src/primitive.ts",
 							"line": 22,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/primitive.ts#L22"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/primitive.ts#L22"
 						}
 					],
 					"parameters": [
@@ -10826,7 +10826,7 @@
 					"fileName": "src/primitive.ts",
 					"line": 39,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/primitive.ts#L39"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/primitive.ts#L39"
 				}
 			],
 			"signatures": [
@@ -10881,7 +10881,7 @@
 							"fileName": "src/primitive.ts",
 							"line": 39,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/primitive.ts#L39"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/primitive.ts#L39"
 						}
 					],
 					"parameters": [
@@ -10921,9 +10921,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 556,
+					"line": 558,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L556"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L558"
 				}
 			],
 			"signatures": [
@@ -10955,9 +10955,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 556,
+							"line": 558,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L556"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L558"
 						}
 					],
 					"parameters": [
@@ -11019,9 +11019,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 580,
+					"line": 582,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L580"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L582"
 				}
 			],
 			"signatures": [
@@ -11053,9 +11053,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 580,
+							"line": 582,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L580"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L582"
 						}
 					],
 					"parameters": [
@@ -11114,9 +11114,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 599,
+					"line": 601,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L599"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L601"
 				}
 			],
 			"signatures": [
@@ -11148,9 +11148,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 599,
+							"line": 601,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L599"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L601"
 						}
 					],
 					"parameters": [
@@ -11209,9 +11209,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 614,
+					"line": 616,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L614"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L616"
 				}
 			],
 			"signatures": [
@@ -11243,9 +11243,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 614,
+							"line": 616,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L614"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L616"
 						}
 					],
 					"parameters": [
@@ -11336,9 +11336,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 568,
+					"line": 570,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L568"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L570"
 				}
 			],
 			"signatures": [
@@ -11370,9 +11370,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 568,
+							"line": 570,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L568"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L570"
 						}
 					],
 					"parameters": [
@@ -11431,9 +11431,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 634,
+					"line": 636,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L634"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L636"
 				}
 			],
 			"signatures": [
@@ -11465,9 +11465,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 634,
+							"line": 636,
 							"character": 10,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L634"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L636"
 						}
 					],
 					"parameters": [
@@ -11527,9 +11527,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 665,
+					"line": 667,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L665"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L667"
 				}
 			],
 			"signatures": [
@@ -11561,9 +11561,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 665,
+							"line": 667,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L665"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L667"
 						}
 					],
 					"parameters": [
@@ -11654,9 +11654,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1511,
+					"line": 1513,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1511"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1513"
 				}
 			],
 			"signatures": [
@@ -11688,9 +11688,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1511,
+							"line": 1513,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1511"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1513"
 						}
 					],
 					"parameters": [
@@ -11732,9 +11732,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1589,
+					"line": 1591,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1589"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1591"
 				}
 			],
 			"signatures": [
@@ -11766,9 +11766,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1589,
+							"line": 1591,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1589"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1591"
 						}
 					],
 					"parameters": [
@@ -11817,7 +11817,7 @@
 					"fileName": "src/otoa.ts",
 					"line": 31,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/otoa.ts#L31"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/otoa.ts#L31"
 				}
 			],
 			"signatures": [
@@ -11901,7 +11901,7 @@
 							"fileName": "src/otoa.ts",
 							"line": 31,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/otoa.ts#L31"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/otoa.ts#L31"
 						}
 					],
 					"parameters": [
@@ -11990,7 +11990,7 @@
 					"fileName": "src/user-agent.ts",
 					"line": 48,
 					"character": 16,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L48"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L48"
 				}
 			],
 			"signatures": [
@@ -12042,7 +12042,7 @@
 							"fileName": "src/user-agent.ts",
 							"line": 48,
 							"character": 16,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/user-agent.ts#L48"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/user-agent.ts#L48"
 						}
 					],
 					"parameters": [
@@ -12086,7 +12086,7 @@
 					"fileName": "src/pojo.ts",
 					"line": 10,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/pojo.ts#L10"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/pojo.ts#L10"
 				}
 			],
 			"signatures": [
@@ -12120,7 +12120,7 @@
 							"fileName": "src/pojo.ts",
 							"line": 10,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/pojo.ts#L10"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/pojo.ts#L10"
 						}
 					],
 					"typeParameters": [
@@ -12194,7 +12194,7 @@
 					"fileName": "src/bits.ts",
 					"line": 52,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L52"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L52"
 				}
 			],
 			"signatures": [
@@ -12228,7 +12228,7 @@
 							"fileName": "src/bits.ts",
 							"line": 52,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L52"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L52"
 						}
 					],
 					"parameters": [
@@ -12270,7 +12270,7 @@
 					"fileName": "src/bits.ts",
 					"line": 69,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L69"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L69"
 				}
 			],
 			"signatures": [
@@ -12321,7 +12321,7 @@
 							"fileName": "src/bits.ts",
 							"line": 69,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/bits.ts#L69"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/bits.ts#L69"
 						}
 					],
 					"parameters": [
@@ -12378,9 +12378,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 689,
+					"line": 691,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L689"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L691"
 				}
 			],
 			"signatures": [
@@ -12430,9 +12430,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 689,
+							"line": 691,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L689"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L691"
 						}
 					],
 					"parameters": [
@@ -12483,9 +12483,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 757,
+					"line": 759,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L757"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L759"
 				}
 			],
 			"signatures": [
@@ -12517,9 +12517,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 757,
+							"line": 759,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L757"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L759"
 						}
 					],
 					"parameters": [
@@ -12597,9 +12597,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 714,
+					"line": 716,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L714"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L716"
 				}
 			],
 			"signatures": [
@@ -12640,9 +12640,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 714,
+							"line": 716,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L714"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L716"
 						}
 					],
 					"parameters": [
@@ -12739,9 +12739,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 842,
+					"line": 844,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L842"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L844"
 				}
 			],
 			"signatures": [
@@ -12773,9 +12773,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 842,
+							"line": 844,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L842"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L844"
 						}
 					],
 					"parameters": [
@@ -12856,9 +12856,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 886,
+					"line": 888,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L886"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L888"
 				}
 			],
 			"signatures": [
@@ -12890,9 +12890,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 886,
+							"line": 888,
 							"character": 10,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L886"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L888"
 						}
 					],
 					"parameters": [
@@ -12971,9 +12971,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 828,
+					"line": 830,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L828"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L830"
 				}
 			],
 			"signatures": [
@@ -13005,9 +13005,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 828,
+							"line": 830,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L828"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L830"
 						}
 					],
 					"parameters": [
@@ -13069,9 +13069,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 788,
+					"line": 790,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L788"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L790"
 				}
 			],
 			"signatures": [
@@ -13103,9 +13103,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 788,
+							"line": 790,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L788"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L790"
 						}
 					],
 					"parameters": [
@@ -13186,9 +13186,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 861,
+					"line": 863,
 					"character": 10,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L861"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L863"
 				}
 			],
 			"signatures": [
@@ -13220,9 +13220,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 861,
+							"line": 863,
 							"character": 10,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L861"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L863"
 						}
 					],
 					"parameters": [
@@ -13301,9 +13301,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 771,
+					"line": 773,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L771"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L773"
 				}
 			],
 			"signatures": [
@@ -13335,9 +13335,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 771,
+							"line": 773,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L771"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L773"
 						}
 					],
 					"parameters": [
@@ -13399,9 +13399,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 911,
+					"line": 913,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L911"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L913"
 				}
 			],
 			"signatures": [
@@ -13442,9 +13442,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 911,
+							"line": 913,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L911"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L913"
 						}
 					],
 					"parameters": [
@@ -13484,9 +13484,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 933,
+					"line": 935,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L933"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L935"
 				}
 			],
 			"signatures": [
@@ -13518,9 +13518,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 933,
+							"line": 935,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L933"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L935"
 						}
 					],
 					"parameters": [
@@ -13579,9 +13579,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 921,
+					"line": 923,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L921"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L923"
 				}
 			],
 			"signatures": [
@@ -13613,9 +13613,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 921,
+							"line": 923,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L921"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L923"
 						}
 					],
 					"parameters": [
@@ -13655,9 +13655,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 978,
+					"line": 980,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L978"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L980"
 				}
 			],
 			"signatures": [
@@ -13689,9 +13689,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 978,
+							"line": 980,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L978"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L980"
 						}
 					],
 					"parameters": [
@@ -13750,9 +13750,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 961,
+					"line": 963,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L961"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L963"
 				}
 			],
 			"signatures": [
@@ -13784,9 +13784,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 961,
+							"line": 963,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L961"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L963"
 						}
 					],
 					"parameters": [
@@ -13826,9 +13826,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1005,
+					"line": 1007,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1005"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1007"
 				}
 			],
 			"signatures": [
@@ -13860,9 +13860,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1005,
+							"line": 1007,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1005"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1007"
 						}
 					],
 					"parameters": [
@@ -13921,9 +13921,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 993,
+					"line": 995,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L993"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L995"
 				}
 			],
 			"signatures": [
@@ -13955,9 +13955,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 993,
+							"line": 995,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L993"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L995"
 						}
 					],
 					"parameters": [
@@ -13997,9 +13997,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1018,
+					"line": 1020,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1018"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1020"
 				}
 			],
 			"signatures": [
@@ -14031,9 +14031,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1018,
+							"line": 1020,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1018"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1020"
 						}
 					],
 					"parameters": [
@@ -14092,9 +14092,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1061,
+					"line": 1063,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1061"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1063"
 				}
 			],
 			"signatures": [
@@ -14126,9 +14126,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1061,
+							"line": 1063,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1061"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1063"
 						}
 					],
 					"parameters": [
@@ -14219,9 +14219,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1090,
+					"line": 1092,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1090"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1092"
 				}
 			],
 			"signatures": [
@@ -14253,9 +14253,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1090,
+							"line": 1092,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1090"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1092"
 						}
 					],
 					"parameters": [
@@ -14346,9 +14346,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1073,
+					"line": 1075,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1073"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1075"
 				}
 			],
 			"signatures": [
@@ -14380,9 +14380,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1073,
+							"line": 1075,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1073"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1075"
 						}
 					],
 					"parameters": [
@@ -14441,9 +14441,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1112,
+					"line": 1114,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1112"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1114"
 				}
 			],
 			"signatures": [
@@ -14484,9 +14484,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1112,
+							"line": 1114,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1112"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1114"
 						}
 					],
 					"parameters": [
@@ -14545,9 +14545,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1146,
+					"line": 1148,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1146"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1148"
 				}
 			],
 			"signatures": [
@@ -14579,9 +14579,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1146,
+							"line": 1148,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1146"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1148"
 						}
 					],
 					"parameters": [
@@ -14672,9 +14672,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1125,
+					"line": 1127,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1125"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1127"
 				}
 			],
 			"signatures": [
@@ -14706,9 +14706,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1125,
+							"line": 1127,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1125"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1127"
 						}
 					],
 					"parameters": [
@@ -14767,9 +14767,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1166,
+					"line": 1168,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1166"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1168"
 				}
 			],
 			"signatures": [
@@ -14801,9 +14801,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1166,
+							"line": 1168,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1166"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1168"
 						}
 					],
 					"parameters": [
@@ -14843,9 +14843,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1049,
+					"line": 1051,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1049"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1051"
 				}
 			],
 			"signatures": [
@@ -14877,9 +14877,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1049,
+							"line": 1051,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1049"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1051"
 						}
 					],
 					"parameters": [
@@ -14938,9 +14938,9 @@
 			"sources": [
 				{
 					"fileName": "src/strings.ts",
-					"line": 1183,
+					"line": 1185,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1183"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1185"
 				}
 			],
 			"signatures": [
@@ -14981,9 +14981,9 @@
 					"sources": [
 						{
 							"fileName": "src/strings.ts",
-							"line": 1183,
+							"line": 1185,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1183"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1185"
 						}
 					],
 					"parameters": [
@@ -15044,7 +15044,7 @@
 					"fileName": "src/wc.ts",
 					"line": 36,
 					"character": 9,
-					"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L36"
+					"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/wc.ts#L36"
 				}
 			],
 			"signatures": [
@@ -15127,7 +15127,7 @@
 							"fileName": "src/wc.ts",
 							"line": 36,
 							"character": 9,
-							"url": "https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/wc.ts#L36"
+							"url": "https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/wc.ts#L36"
 						}
 					],
 					"parameters": [

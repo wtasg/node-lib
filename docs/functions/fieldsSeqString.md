@@ -8,7 +8,7 @@
 
 > **fieldsSeqString**(`s`): `Generator`\<`string`, `void`, `unknown`\>
 
-Defined in: [src/strings.ts:432](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L432)
+Defined in: [src/strings.ts:434](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L434)
 
 FieldsSeq returns an iterator over substrings of s, split around each
 instance of one or more consecutive white space characters.

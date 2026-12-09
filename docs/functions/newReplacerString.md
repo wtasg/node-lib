@@ -8,7 +8,7 @@
 
 > **newReplacerString**(...`oldnew`): [`ReplacerString`](../classes/ReplacerString.md)
 
-Defined in: [src/strings.ts:1589](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L1589)
+Defined in: [src/strings.ts:1591](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L1591)
 
 NewReplacer returns a new Replacer from a list of old, new string pairs.
 Replacements are performed in the order they appear in the target string,

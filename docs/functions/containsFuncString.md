@@ -8,7 +8,7 @@
 
 > **containsFuncString**(`s`, `f`): `boolean`
 
-Defined in: [src/strings.ts:199](https://github.com/wtasg/node-lib/blob/39ad7d8e4e34198e47f4ea400be9359fa9965626/src/strings.ts#L199)
+Defined in: [src/strings.ts:201](https://github.com/wtasg/node-lib/blob/5a85390d510a4e5e694db69630905c9764ef2c6c/src/strings.ts#L201)
 
 ContainsFunc reports whether any Unicode code point r in s satisfies f(r).
 
